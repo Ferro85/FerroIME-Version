@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "com.ferhat.klavye.v2",
-  "versionCode": 144,
+  "versionCode": 145,
   "minSdk": 29,
   "size": 163267835,
-  "sha256": "1cfccbacb13ced481e4c3df83d5db3e99182e3a695ae3bf04919af7506341491",
-  "notes": "FerroIME 144"
+  "sha256": "ec0f276bd88f810c2ac1a1b54d407df4ae1eef1d592949d29810cf5fe3d6457b",
+  "notes": "FerroIME 145"
 }
